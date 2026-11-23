@@ -3,6 +3,11 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- SVG Own Background Rect -->
+    <path
+        android:fillColor="#FEF9FF"
+        android:pathData="M0,0h108v108h-108z" />
+
     <path
         android:fillColor="#231F20"
         android:pathData="M43.5693,70.5518H42.5908C41.7649,69.9468 40.9788,69.2747 40.2412,68.5371C39.5036,67.7995 38.8306,67.0136 38.2256,66.1875V65.209H43.5693V70.5518Z" />
